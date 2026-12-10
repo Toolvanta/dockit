@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Business Document Maker",
   tagline: "Free Business Document Maker tools that run in your browser",
   description: "Business Document Maker for shops, contractors and small companies: Quotation maker for contractors, Shop price list and menu maker, Receipt generator, Delivery challan maker, Purchase order maker, Shipping label maker, Bilingual business card maker, Letterhead maker, Certificate maker, Loyalty card maker, Price tag and barcode label printer, Shop hours sign maker, Salon price list maker, Tailor measurement card, Bakery order form maker, Invoice generator for small shops, Visiting card QR maker, Gift voucher maker. Free tools that run in your browser — your files never leave your device.",
-  url: "https://dockit.netlify.app",
+  url: "https://toolvanta-dockit.netlify.app",
   theme: { accent: "#a57bea" },
   tools: [
     {

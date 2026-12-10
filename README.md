@@ -1,4 +1,4 @@
-# Business Document Maker (dockit.netlify.app)
+# Business Document Maker (toolvanta-dockit.netlify.app)
 
 Business Document Maker is a set of 18 browser tools that let shops, contractors, suppliers, salons, tailors and bakeries make their everyday paperwork: quotations, invoices, receipts, purchase orders, challans, labels, price lists, cards, certificates and vouchers. Four tools are finished today (quotation, receipt, purchase order and invoice); everything runs in the browser and no business or customer data is uploaded. This README is the build prompt: an AI agent given only this file should be able to finish the site to a high standard.
 
@@ -7,9 +7,9 @@ Business Document Maker is a set of 18 browser tools that let shops, contractors
 | Item | Value |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://dockit.netlify.app |
+| Live URL | https://toolvanta-dockit.netlify.app |
 | Category | B. PDF & Documents |
-| Sister projects | PDF Studio (`apps/pdfweave`, pdfweave.netlify.app), Docs Kit (`apps/fileconvertly`, fileconvertlab.netlify.app), Office Letter Generator (`apps/letterkit`, letterkit.netlify.app), Printables (`apps/printkit`, printkit.netlify.app) |
+| Sister projects | PDF Studio (`apps/pdfweave`, pdfweave.netlify.app), Docs Kit (`apps/fileconvertly`, fileconvertlab.netlify.app), Office Letter Generator (`apps/letterkit`, letterkit.netlify.app), Printables (`apps/printkit`, toolvanta-printkit.netlify.app) |
 | Local dev port | 4192 (`npm run dev`, then http://localhost:4192) |
 | Tools ready | 4 of 18: Quotation maker for contractors (`/`), Receipt generator, Purchase order maker, Invoice generator for small shops |
 | Audience 1: small shops and traders | A hardware shop in Gujranwala or a mobile accessories stall in Saddar issuing invoices and receipts with NTN or STRN, printing price tags and a shop hours sign |
@@ -20,7 +20,7 @@ Business Document Maker is a set of 18 browser tools that let shops, contractors
 
 ## 2. Prompt for the AI agent
 
-You are building Business Document Maker at dockit.netlify.app, inside a Next.js monorepo (`.` (repo root)). The goal: a small business owner opens the site on a phone or a shop counter PC and produces a correct, good-looking document (quotation, invoice, receipt, PO, challan, label, price list, card, certificate, voucher) ready to print, send as PDF or share on WhatsApp, without an account and without their customer list living on someone else's server.
+You are building Business Document Maker at toolvanta-dockit.netlify.app, inside a Next.js monorepo (`.` (repo root)). The goal: a small business owner opens the site on a phone or a shop counter PC and produces a correct, good-looking document (quotation, invoice, receipt, PO, challan, label, price list, card, certificate, voucher) ready to print, send as PDF or share on WhatsApp, without an account and without their customer list living on someone else's server.
 
 The users are owners and staff of small shops, contractors, suppliers, salons, tailors and bakeries, mostly in Pakistan, India, the Gulf and among South Asian businesses abroad. They think in PKR, lakh and crore, often want Urdu or Arabic next to English, print on A4, A5 or 80 mm thermal printers, and judge a tool by whether the printout looks like it came from a real company.
 
@@ -503,7 +503,7 @@ English stays at the root. Ten more locales live under prefixes: `es` Spanish, `
 ## 7. Technical SEO
 
 - **Rendering:** static export; `page.tsx` renders H1, intro, steps, the about text, FAQ, related links and JSON-LD at build time (the finished tools already do this with `STEPS`, `FAQS` and `ABOUT`); `Tool.tsx` is the client island.
-- **URLs:** trailing slashes, lowercase, one canonical per page on https://dockit.netlify.app.
+- **URLs:** trailing slashes, lowercase, one canonical per page on https://toolvanta-dockit.netlify.app.
 - **Robots and sitemap:** `robots.txt` allows all and points to the sitemap index; per-locale sitemaps with hreflang and real `lastModified` (the finished tools have `lastModified: "2026-12-03"` in `site.config.ts`); coming-soon tools stay `noindex`, out of sitemaps and out of the menu.
 - **Metadata:** Open Graph and Twitter cards; one OG image per tool from `scripts/fix-export.mjs` showing a miniature of that document on the navy band with the ledger rule.
 - **JSON-LD:** `WebSite` and `Organization` on home; `WebApplication` per tool (`applicationCategory: "BusinessApplication"`, price 0, `operatingSystem: "Any (web browser)"`); `BreadcrumbList`; `FAQPage` only where the FAQ is visible; `HowTo` for the visible steps.
@@ -786,4 +786,4 @@ The finished tools already have `h1`, `description`, `intro` and `keywords` in `
 - [ ] Bundle check under 150 KB gzip per route; Lighthouse 95+ on home and the finished tools.
 - [ ] Privacy and cookie policies list every `dockit:`, `make-bills:` and `invoice-and-billing:` key and the `make_bills_v1` IndexedDB store; terms, disclaimer, about, contact and sponsors pages live; sponsor list beside every tool.
 - [ ] Two blog posts from section 8 published after their checks.
-- [ ] Headers in `netlify.toml`; deployed to https://dockit.netlify.app and verified in Search Console and Bing.
+- [ ] Headers in `netlify.toml`; deployed to https://toolvanta-dockit.netlify.app and verified in Search Console and Bing.
